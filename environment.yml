@@ -2,3 +2,6 @@ name: miniqwen
 dependencies:
   - python=3.12
   - pip
+  - pip:
+      - torch==2.15.0
+      - numpy==2.5.5
