@@ -1,0 +1,10 @@
+.conda/
+.venv/
+__pycache__/
+.DS_Store
+.env
+data/
+checkpoints/
+runs/
+*.pt
+*.safetensors
